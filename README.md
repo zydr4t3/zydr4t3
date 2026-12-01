@@ -54,10 +54,12 @@
 ${\textsf{\color{#949494}★ = current  ||  ᯓ = mediakins  ||  ⸝⸝ = kins}}$
   
   <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/dan_mandel.png"></a>ㅤ ᯓ [Dan Mandel](https://villains.fandom.com/wiki/Dan_Mandel) [ Dan VS. ] ・ Me IRL.
+
+  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/shiggy.png"></a>ㅤ ★ [Tomura Shigaraki](https://villains.fandom.com/wiki/Tomura_Shigaraki) [ My Hero Academia ] ・ Mediakin.
   
   <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/topher.png"></a>ㅤ ᯓ [Topher Bus](https://villains.fandom.com/wiki/Topher_Bus) [ Clone High ] ・ Mediakin.
   
-  <a href="" target="_blank"><img width="22" src="https://file.garden/aW_DAafqA36RH8b9/characters/eric_cartman.png"></a> ㅤ ★ [Eric T. Cartman](https://villains.fandom.com/wiki/Eric_Cartman) [ South Park ] ・ Mediakin.
+  <a href="" target="_blank"><img width="22" src="https://file.garden/aW_DAafqA36RH8b9/characters/eric_cartman.png"></a> ㅤ ᯓ [Eric T. Cartman](https://villains.fandom.com/wiki/Eric_Cartman) [ South Park ] ・ Mediakin.
   
   <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/adam%20sip.png"></a>ㅤ ᯓ [First Man Adam](https://villains.fandom.com/wiki/Adam_(Hellaverse)) [ Hazbin Hotel ] ・ Mediakin.
   
