@@ -45,7 +45,7 @@
     <br>
   </div>
   <div>
-    <a href="https://repoman.straw.page/">STRAWPAGE .⠀</a>
+    <a href="https://tomurashgrk.straw.page/">STRAWPAGE .⠀</a>
     <a>⠀⠀⠀⠀</a>
     <a href="https://ko-fi.com/zydr4t3/commissions">COMMISSIONS .⠀</a>
     <a>⠀⠀⠀⠀</a>
