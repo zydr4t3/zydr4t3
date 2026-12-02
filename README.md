@@ -55,7 +55,7 @@
   <div>
     <a href="https://guns.lol/zy.dr4t3">GUNS.LOL .⠀</a>
     <a>⠀⠀⠀⠀</a>
-    <a href="https://pronouns.page/@zy.dr4t3">PRNS.PAGE .⠀</a>
+    <a href="https://en.pronouns.page/@zy.dr4t3">PRNS.PAGE .⠀</a>
     <a>⠀⠀⠀⠀</a>
     <a href="https://colormytree.me/2026/01M8VYVH68TRE4CNGYHPM3E4FQ">COLOR TREE .⠀</a>
     <br>
