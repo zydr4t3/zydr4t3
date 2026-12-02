@@ -37,14 +37,27 @@
   <details align="center">
     <summary> ${\textsf{\color{#e0e0e0}Click for ata, rentry and other...}}$ </summary>
   <div>
-    <a href="https://zydr4t3.atabook.org/">
-  <img height="30" alt="ata" src="https://files.catbox.moe/p14wy7.webp">
+    <a href="https://zydr4t3.atabook.org/">ATABOOK .⠀</a>
     <a>⠀⠀⠀⠀</a>
-    <a href="https://rentry.co/dan-vs">
-    <img height="30" alt="rentry" src="https://rentry.co/static/icons/512.png">
+    <a href="https://rentry.co/dan-vs">RENTRY .⠀</a>
     <a>⠀⠀⠀⠀</a>
-    <a href="https://ko-fi.com/zydr4t3/commissions">
-    <img height="30" alt="kofi" src="https://files.catbox.moe/se7r41.png">
+    <a href="https://rentry.co/revengelist" >HOARD .⠀</a>
+    <br>
+  </div>
+  <div>
+    <a href="https://repoman.straw.page/">STRAWPAGE .⠀</a>
+    <a>⠀⠀⠀⠀</a>
+    <a href="https://ko-fi.com/zydr4t3/commissions">COMMISSIONS .⠀</a>
+    <a>⠀⠀⠀⠀</a>
+    <a href="https://artfight.net/~zydr4t3">ARTFIGHT .⠀</a>
+    <br>
+  </div>
+  <div>
+    <a href="https://guns.lol/zy.dr4t3">GUNS.LOL .⠀</a>
+    <a>⠀⠀⠀⠀</a>
+    <a href="https://pronouns.page/@zy.dr4t3">PRNS.PAGE .⠀</a>
+    <a>⠀⠀⠀⠀</a>
+    <a href="https://colormytree.me/2026/01M8VYVH68TRE4CNGYHPM3E4FQ">COLOR TREE .⠀</a>
     <br>
   </div>
   </details>
