@@ -35,7 +35,7 @@
   </tr>
   </table>
   <details align="center">
-    <summary> ${\textsf{\color{#e0e0e0}Click for ata, rentry and other...}}$ </summary>
+    <summary> ${\textsf{\color{#e0e0e0}Click for atabook, rentry and other...}}$ </summary>
   <div>
     <a href="https://zydr4t3.atabook.org/">ATABOOK .⠀</a>
     <a>⠀⠀⠀⠀</a>
