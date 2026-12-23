@@ -41,15 +41,7 @@
     <a>⠀⠀⠀⠀</a>
     <a href="https://rentry.co/dan-vs">RENTRY .⠀</a>
     <a>⠀⠀⠀⠀</a>
-    <a href="https://rentry.co/revengelist" >HOARD .⠀</a>
-    <br>
-  </div>
-  <div>
     <a href="https://tomurashgrk.straw.page/">STRAWPAGE .⠀</a>
-    <a>⠀⠀⠀⠀</a>
-    <a href="https://ko-fi.com/zydr4t3/commissions">COMMISSIONS .⠀</a>
-    <a>⠀⠀⠀⠀</a>
-    <a href="https://artfight.net/~zydr4t3">ARTFIGHT .⠀</a>
     <br>
   </div>
   <div>
