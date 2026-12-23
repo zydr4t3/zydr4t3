@@ -67,18 +67,18 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Anton&duration=1&pause=1&color=FFFFFF&center=true&multiline=true&repeat=false&width=435&height=70&lines=Mediakins%2C+kins%2C+hyperfixes...;Whatever+the+fuck+you+wanna+call+them+." alt="Typing SVG" /></a>
 <details align="center">
 <summary>
-ㅤ ${\textsf{\color{#e0e0e0}Click to show list of kins, mediakins and similar...}}$ </summary>
+ㅤ ${\textsf{\color{#e0e0e0}Click to show list of kins, psychkins and similar...}}$ </summary>
 ${\textsf{\color{#949494}★ = current  ||  ᯓ = mediakins  ||  ⸝⸝ = kins}}$
   
   <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/dan_mandel.png"></a>ㅤ ᯓ [Dan Mandel](https://villains.fandom.com/wiki/Dan_Mandel) [ Dan VS. ] ・ Me IRL.
 
-  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/shiggy.png"></a>ㅤ ★ [Tomura Shigaraki](https://villains.fandom.com/wiki/Tomura_Shigaraki) [ MHA ] ・ Mediakin.
+  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/shiggy.png"></a>ㅤ ★ [Tomura Shigaraki](https://villains.fandom.com/wiki/Tomura_Shigaraki) [ MHA ] ・ Psychkin.
   
-  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/topher.png"></a>ㅤ ᯓ [Topher Bus](https://villains.fandom.com/wiki/Topher_Bus) [ Clone High ] ・ Mediakin.
+  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/topher.png"></a>ㅤ ᯓ [Topher Bus](https://villains.fandom.com/wiki/Topher_Bus) [ Clone High ] ・ Psychkin.
   
-  <a href="" target="_blank"><img width="22" src="https://file.garden/aW_DAafqA36RH8b9/characters/eric_cartman.png"></a> ㅤ ᯓ [Eric T. Cartman](https://villains.fandom.com/wiki/Eric_Cartman) [ South Park ] ・ Mediakin.
+  <a href="" target="_blank"><img width="22" src="https://file.garden/aW_DAafqA36RH8b9/characters/eric_cartman.png"></a> ㅤ ᯓ [Eric T. Cartman](https://villains.fandom.com/wiki/Eric_Cartman) [ South Park ] ・ Psychkin.
   
-  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/adam%20sip.png"></a>ㅤ ᯓ [First Man Adam](https://villains.fandom.com/wiki/Adam_(Hellaverse)) [ Hazbin Hotel ] ・ Mediakin.
+  <a href="" target="_blank"><img width="26" src="https://file.garden/aW_DAafqA36RH8b9/characters/adam%20sip.png"></a>ㅤ ᯓ [First Man Adam](https://villains.fandom.com/wiki/Adam_(Hellaverse)) [ Hazbin Hotel ] ・ Psychkin.
   
   <a href="https://file.garden/Zy_Q1dCuUwZRDNyl/gourdyicon.png" target="_blank"><img width="25" src="https://file.garden/aW_DAafqA36RH8b9/characters/azulin.jpg"></a>ㅤ ⸝⸝ [Azulin](https://villains.fandom.com/wiki/Bluey) [ Unicorn Wars ] ・ Kin.
   
